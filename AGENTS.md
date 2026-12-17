@@ -38,8 +38,8 @@ DevOps, current status per repo, open critical questions):
 - `web/` and `api/` are both deployed to production (`openathar.org`,
   `api.openathar.org`, GitOps via `athar-ops`); `mobile/` is an MVP. See
   [`docs/architecture.md`](docs/architecture.md) for the honest state of each.
-- The API roadmap is shipped except Qur'an/Adhkar content (needs a
-  licence-clean text source — a product decision). The tree video on the web
+- The API roadmap is shipped except Adhkar content (Qur'an text and the
+  Ramadan timetable went live 2026-12-16). The tree video on the web
   start page has an unclarified licence: `web/public/beit-athar/CREDITS.md`.
 - Submodule discipline: work inside the submodule folder, then bump the
   pointer here. No extra top-level clone.
