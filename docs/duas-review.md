@@ -1,6 +1,6 @@
 # Fachprüfung der Du'as und Hadith-Texte
 
-Erzeugt mit `mobile/scripts/duas/review-pack.ts` aus dem Datenstand der App. 42 Du'as, 1 Überlieferung, 13 Propheten, 9 Gebets-Sunnah-Hinweise, 7 Kalendertage.
+Erzeugt mit `mobile/scripts/duas/review-pack.ts` aus dem Datenstand der App. 68 Du'as, 1 Überlieferung, 13 Propheten, 9 Gebets-Sunnah-Hinweise, 7 Kalendertage.
 
 **Status: nicht geprüft.** Die Bedeutungen und Anlässe sind für Athar geschrieben (keine Übersetzung kopiert) und die App kennzeichnet sie bis zur Freigabe als Entwurf (`MEANINGS_APPROVED = false` in `data/adhkar.ts` und `data/narrations.ts`, `TRANSLATIONS_APPROVED` bei den Namen).
 
@@ -16,7 +16,7 @@ Erzeugt mit `mobile/scripts/duas/review-pack.ts` aus dem Datenstand der App. 42 
 
 **Wie die Texte entstanden sind:** Der arabische Text wird mit `scripts/duas/` wörtlich aus dem offenen Datensatz `fawazahmed0/hadith-api` (Unlicense) geschnitten, nichts aus dem Gedächtnis. Aufgenommen sind nur Überlieferungen, die in Bukhari/Muslim stehen oder von al-Albani als sahih/hasan eingestuft sind. Ein reines Urteil über die Überlieferungskette ("Hasan Isnad") reicht nicht (Abu Dawud 5090 ist deshalb draußen). Die Nummern folgen sunnah.com; in manchen gedruckten Ausgaben weichen sie ab (Muslim 2655 dort 2654).
 
-Einstufungen im Bestand: Sahih 38, Hasan 4.
+Einstufungen im Bestand: Sahih 60, Hasan 8.
 
 **Bitte besonders prüfen (Entscheidungen, die ich getroffen habe):**
 
@@ -80,7 +80,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** حين يصبح وحين يمسي، مائة مرة
 - **Bedeutung (en):** Glory be to Allah, and praise be to Him.
 - **Bedeutung (de):** Gepriesen sei Allah, und Lob sei Ihm.
-- **Gezeigt in:** Tageszeit fajr; Tageszeit asr; Adhkar Morgen; Adhkar Abend
+- **Gezeigt in:** Tageszeit fajr; Tageszeit asr; Adhkar Morgen; Adhkar Abend; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.5 `aslih` — He ﷺ used to say it
@@ -93,7 +93,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** كان رسول الله ﷺ يقوله
 - **Bedeutung (en):** O Allah, set right for me my religion, which is the safeguard of my affairs; set right for me my world, in which is my living; set right for me my Hereafter, to which is my return; make life an increase for me in every good, and make death a rest for me from every evil.
 - **Bedeutung (de):** O Allah, bringe mir meine Religion in Ordnung, die der Schutz meiner Angelegenheiten ist; bringe mir meine Welt in Ordnung, in der mein Lebensunterhalt liegt; bringe mir mein Jenseits in Ordnung, zu dem meine Rückkehr ist; mache das Leben für mich zu einer Mehrung in allem Guten und den Tod zu einer Ruhe vor allem Übel.
-- **Gezeigt in:** Tageszeit fajr
+- **Gezeigt in:** Tageszeit fajr; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.6 `nafsi` — He ﷺ used to say it
@@ -106,7 +106,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** كان رسول الله ﷺ يقوله
 - **Bedeutung (en):** O Allah, I seek refuge in You from helplessness and laziness, from cowardice and miserliness, from decrepit old age and the punishment of the grave. O Allah, give my soul its piety and purify it — You are the best to purify it; You are its Protector and its Master. O Allah, I seek refuge in You from knowledge that does not benefit, from a heart that is not humble, from a soul that is never satisfied, and from a du’a that is not answered.
 - **Bedeutung (de):** O Allah, ich suche Zuflucht bei Dir vor Unvermögen und Trägheit, vor Feigheit und Geiz, vor Altersschwäche und der Strafe des Grabes. O Allah, gib meiner Seele ihre Gottesfurcht und läutere sie — Du bist der Beste, der sie läutert; Du bist ihr Beschützer und ihr Herr. O Allah, ich suche Zuflucht bei Dir vor Wissen, das nicht nützt, vor einem Herzen, das nicht demütig ist, vor einer Seele, die nicht satt wird, und vor einem Du’a, das nicht erhört wird.
-- **Gezeigt in:** Tageszeit fajr
+- **Gezeigt in:** Tageszeit fajr; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.7 `bismillah` — Morning and evening, three times
@@ -134,7 +134,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** في يوم مائة مرة
 - **Bedeutung (en):** There is no god but Allah alone, without partner. His is the dominion and His the praise, and He has power over all things.
 - **Bedeutung (de):** Es gibt keinen Gott außer Allah allein, ohne Teilhaber. Ihm gehört die Herrschaft und Ihm das Lob, und Er hat Macht über alle Dinge.
-- **Gezeigt in:** Tageszeit sunrise; Adhkar Morgen
+- **Gezeigt in:** Tageszeit sunrise; Adhkar Morgen; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.9 `worry` — He ﷺ said it often
@@ -147,7 +147,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** كان ﷺ يكثر من قوله
 - **Bedeutung (en):** O Allah, I seek refuge in You from worry and grief, from helplessness and laziness, from miserliness and cowardice, from the burden of debt and from being overpowered by people.
 - **Bedeutung (de):** O Allah, ich suche Zuflucht bei Dir vor Sorge und Kummer, vor Unvermögen und Trägheit, vor Geiz und Feigheit, vor der Last der Schulden und davor, von Menschen überwältigt zu werden.
-- **Gezeigt in:** Tageszeit sunrise
+- **Gezeigt in:** Tageszeit sunrise; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.10 `hasana` — His ﷺ most frequent du’a
@@ -160,7 +160,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** أكثر دعاء النبي ﷺ
 - **Bedeutung (en):** Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.
 - **Bedeutung (de):** Unser Herr, gib uns im Diesseits Gutes und im Jenseits Gutes und bewahre uns vor der Strafe des Feuers.
-- **Gezeigt in:** Tageszeit sunrise; Tageszeit dhuhr
+- **Gezeigt in:** Tageszeit sunrise; Tageszeit dhuhr; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.11 `ilm` — He ﷺ used to say it
@@ -173,7 +173,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** كان رسول الله ﷺ يقوله
 - **Bedeutung (en):** O Allah, benefit me with what You have taught me, teach me what will benefit me, and increase me in knowledge.
 - **Bedeutung (de):** O Allah, lass mich Nutzen ziehen aus dem, was Du mich gelehrt hast, lehre mich, was mir nützt, und mehre mein Wissen.
-- **Gezeigt in:** Tageszeit sunrise
+- **Gezeigt in:** Tageszeit sunrise; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.12 `ikfini` — For a debt — Ali passed it on from him ﷺ: even a debt as big as a mountain, Allah would settle it
@@ -186,7 +186,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** لقضاء الدَّين — علّمه عليٌّ عن النبي ﷺ: لو كان عليك مثل جبل دَينًا أدّاه الله عنك
 - **Bedeutung (en):** O Allah, suffice me with what You have made lawful instead of what You have forbidden, and by Your grace make me free of need of all besides You.
 - **Bedeutung (de):** O Allah, lass mir das von Dir Erlaubte genügen statt des Verbotenen, und mache mich durch Deine Huld unabhängig von allen außer Dir.
-- **Gezeigt in:** Tageszeit sunrise
+- **Gezeigt in:** Tageszeit sunrise; Du'as durch den Tag: morning
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.13 `dhikr` — At the end of every prayer
@@ -199,7 +199,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** في دبر كل صلاة
 - **Bedeutung (en):** O Allah, help me to remember You, to thank You, and to worship You well.
 - **Bedeutung (de):** O Allah, hilf mir, Deiner zu gedenken, Dir zu danken und Dir auf schöne Weise zu dienen.
-- **Gezeigt in:** Tageszeit dhuhr
+- **Gezeigt in:** Tageszeit dhuhr; Du'as durch den Tag: out
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.14 `heart` — He ﷺ said it often
@@ -212,7 +212,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** كان ﷺ يكثر أن يقوله
 - **Bedeutung (en):** O Turner of hearts, keep my heart firm upon Your religion.
 - **Bedeutung (de):** O Du, der die Herzen wendet, festige mein Herz in Deiner Religion.
-- **Gezeigt in:** Tageszeit dhuhr
+- **Gezeigt in:** Tageszeit dhuhr; Du'as durch den Tag: out
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.15 `huda` — One of his ﷺ du’as
@@ -225,7 +225,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** من دعاء النبي ﷺ
 - **Bedeutung (en):** O Allah, I ask You for guidance, piety, chastity and freedom from need.
 - **Bedeutung (de):** O Allah, ich bitte Dich um Rechtleitung, Gottesfurcht, Keuschheit und Unabhängigkeit.
-- **Gezeigt in:** Tageszeit dhuhr
+- **Gezeigt in:** Tageszeit dhuhr; Du'as durch den Tag: out
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.16 `zalamtu` — In the prayer — he ﷺ taught it to Abu Bakr
@@ -238,7 +238,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** في الصلاة — علّمه النبي ﷺ أبا بكر
 - **Bedeutung (en):** O Allah, I have wronged myself greatly, and none forgives sins but You; so forgive me with forgiveness from You and have mercy on me — You are the Forgiving, the Merciful.
 - **Bedeutung (de):** O Allah, ich habe mir selbst viel Unrecht getan, und niemand vergibt die Sünden außer Dir; so vergib mir mit Vergebung von Dir und erbarme Dich meiner — Du bist der Allvergebende, der Barmherzige.
-- **Gezeigt in:** Tageszeit dhuhr
+- **Gezeigt in:** Tageszeit dhuhr; Du'as durch den Tag: out
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.17 `sarrif` — He ﷺ said it after telling that the hearts are between two fingers of the Most Merciful
@@ -251,7 +251,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** قاله ﷺ بعد أن أخبر أن القلوب بين إصبعين من أصابع الرحمن
 - **Bedeutung (en):** O Allah, Turner of hearts, turn our hearts to obeying You.
 - **Bedeutung (de):** O Allah, Du Wender der Herzen, wende unsere Herzen zum Gehorsam Dir gegenüber.
-- **Gezeigt in:** Tageszeit dhuhr
+- **Gezeigt in:** Tageszeit dhuhr; Du'as durch den Tag: out
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.18 `sadad` — He ﷺ taught it to Ali
@@ -264,7 +264,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** علّمه النبي ﷺ عليًّا
 - **Bedeutung (en):** O Allah, guide me and keep me on the right course.
 - **Bedeutung (de):** O Allah, leite mich recht und lass mich das Richtige treffen.
-- **Gezeigt in:** Tageszeit dhuhr
+- **Gezeigt in:** Tageszeit dhuhr; Du'as durch den Tag: out
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.19 `evening` — In the evening
@@ -303,7 +303,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** صباحًا ومساءً — سيد الاستغفار
 - **Bedeutung (en):** O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep to Your covenant and promise as far as I am able. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins but You.
 - **Bedeutung (de):** O Allah, Du bist mein Herr, es gibt keinen Gott außer Dir. Du hast mich erschaffen, und ich bin Dein Diener. Ich halte an Deinem Bund und Versprechen fest, so gut ich kann. Ich suche Zuflucht bei Dir vor dem Übel dessen, was ich getan habe. Ich bekenne Deine Gnade an mir und bekenne meine Sünde. So vergib mir, denn niemand vergibt die Sünden außer Dir.
-- **Gezeigt in:** Tageszeit asr; Tageszeit isha; Adhkar Morgen; Adhkar Abend
+- **Gezeigt in:** Tageszeit asr; Tageszeit isha; Adhkar Morgen; Adhkar Abend; Du'as durch den Tag: sleep
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.22 `zawal` — One of his ﷺ du’as
@@ -316,7 +316,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** من دعاء رسول الله ﷺ
 - **Bedeutung (en):** O Allah, I seek refuge in You from the passing of Your blessing, from the turning of the well-being You gave, from the suddenness of Your punishment, and from all Your displeasure.
 - **Bedeutung (de):** O Allah, ich suche Zuflucht bei Dir davor, dass Deine Gnade schwindet und das Wohlergehen von Dir sich wendet, vor Deiner plötzlichen Strafe und vor all Deinem Zorn.
-- **Gezeigt in:** Tageszeit asr
+- **Gezeigt in:** Tageszeit asr; Du'as durch den Tag: evening
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.23 `words` — In the evening, and when stopping at a place
@@ -342,7 +342,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** صباحًا ومساءً — لم يكن ﷺ يدعه
 - **Bedeutung (en):** O Allah, I ask You for well-being in this world and the Hereafter.
 - **Bedeutung (de):** O Allah, ich bitte Dich um Wohlergehen im Diesseits und im Jenseits.
-- **Gezeigt in:** Tageszeit maghrib
+- **Gezeigt in:** Tageszeit maghrib; Du'as durch den Tag: evening
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.25 `karb` — In distress
@@ -355,7 +355,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** عند الكرب
 - **Bedeutung (en):** There is no god but Allah, the Mighty, the Forbearing. There is no god but Allah, Lord of the mighty Throne. There is no god but Allah, Lord of the heavens, Lord of the earth and Lord of the noble Throne.
 - **Bedeutung (de):** Es gibt keinen Gott außer Allah, dem Gewaltigen, dem Nachsichtigen. Es gibt keinen Gott außer Allah, dem Herrn des gewaltigen Thrones. Es gibt keinen Gott außer Allah, dem Herrn der Himmel, dem Herrn der Erde und dem Herrn des edlen Thrones.
-- **Gezeigt in:** Tageszeit maghrib
+- **Gezeigt in:** Tageszeit maghrib; Du'as durch den Tag: evening
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.26 `hayy` — When something distressed him ﷺ
@@ -368,7 +368,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** كان ﷺ إذا كربه أمر قال
 - **Bedeutung (en):** O Ever-Living, O Sustainer of all, by Your mercy I seek help.
 - **Bedeutung (de):** O Lebendiger, o Beständiger, bei Deiner Barmherzigkeit suche ich Hilfe.
-- **Gezeigt in:** Tageszeit maghrib
+- **Gezeigt in:** Tageszeit maghrib; Du'as durch den Tag: evening
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.27 `sleep` — Before sleeping
@@ -394,7 +394,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** إذا أوى إلى فراشه بعد أن ينفضه
 - **Bedeutung (en):** In Your name, my Lord, I lay down my side, and by You I raise it. If You take my soul, have mercy on it; and if You send it back, protect it as You protect Your righteous servants.
 - **Bedeutung (de):** In Deinem Namen, mein Herr, lege ich meine Seite nieder, und durch Dich erhebe ich sie. Wenn Du meine Seele zurückhältst, so erbarme Dich ihrer; und wenn Du sie zurückschickst, so behüte sie, wie Du Deine rechtschaffenen Diener behütest.
-- **Gezeigt in:** Tageszeit isha
+- **Gezeigt in:** Tageszeit isha; Du'as durch den Tag: sleep
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.29 `aslamtu` — Going to bed, after wudu, on the right side — the last words before sleep
@@ -407,7 +407,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** عند النوم بعد الوضوء على الشق الأيمن — آخر ما يقول
 - **Bedeutung (en):** O Allah, I have submitted my face to You, entrusted my affair to You and leaned my back on You, in hope of You and in awe of You. There is no refuge and no escape from You except to You. I believe in Your Book which You sent down and in Your Prophet whom You sent.
 - **Bedeutung (de):** O Allah, ich habe mein Gesicht Dir ergeben, meine Angelegenheit Dir anvertraut und meinen Rücken an Dich gelehnt, in Hoffnung auf Dich und in Ehrfurcht vor Dir. Es gibt keine Zuflucht und keine Rettung vor Dir außer zu Dir. Ich glaube an Dein Buch, das Du herabgesandt hast, und an Deinen Propheten, den Du gesandt hast.
-- **Gezeigt in:** Tageszeit isha
+- **Gezeigt in:** Tageszeit isha; Du'as durch den Tag: sleep
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.30 `qini` — Before sleeping, the right hand under the cheek
@@ -459,7 +459,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** عند الإفطار
 - **Bedeutung (en):** The thirst is gone, the veins are moistened, and the reward is sure, if Allah wills.
 - **Bedeutung (de):** Der Durst ist vergangen, die Adern sind befeuchtet, und der Lohn ist sicher, so Allah will.
-- **Gezeigt in:** Hijri-Regel (Monat 9, maghrib)
+- **Gezeigt in:** Hijri-Regel (Monat 9, maghrib); Du'as durch den Tag: evening
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.34 `hilal` — On seeing the new crescent
@@ -524,7 +524,7 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** حين يمسي وحين يصبح — لم يكن ﷺ يدع هؤلاء الدعوات
 - **Bedeutung (en):** O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion and my worldly life, my family and my wealth. O Allah, cover my faults and calm my fears, and guard me from before me and behind me, from my right and my left and from above me, and I seek refuge in You from being taken unawares from beneath me.
 - **Bedeutung (de):** O Allah, ich bitte Dich um Verzeihung und Wohlergehen im Diesseits und im Jenseits. O Allah, ich bitte Dich um Verzeihung und Wohlergehen in meiner Religion und meinem weltlichen Leben, in meiner Familie und meinem Besitz. O Allah, bedecke meine Blößen und beruhige meine Ängste, und behüte mich von vorn und von hinten, von rechts und von links und von oben, und ich suche Zuflucht bei Dir davor, von unten her überwältigt zu werden.
-- **Gezeigt in:** Adhkar Morgen; Adhkar Abend
+- **Gezeigt in:** Adhkar Morgen; Adhkar Abend; Du'as durch den Tag: evening
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
 ### 2.39 `juwayriya` — After the Fajr prayer, three times — four words that outweigh a morning of dhikr
@@ -577,6 +577,345 @@ Jeder Eintrag unten hat einen Entscheidungskasten: ☐ in Ordnung · ☐ ändern
 - **Anlass (ar):** إذا استيقظ من الليل — ثم استغفر أو دعا استُجيب له
 - **Bedeutung (en):** There is no god but Allah alone, without partner. His is the dominion and His the praise, and He has power over all things. Praise be to Allah, glory be to Allah, there is no god but Allah, Allah is the Greatest, and there is no might and no power except through Allah.
 - **Bedeutung (de):** Es gibt keinen Gott außer Allah allein, ohne Teilhaber. Ihm gehört die Herrschaft und Ihm das Lob, und Er hat Macht über alle Dinge. Das Lob gebührt Allah, gepriesen sei Allah, es gibt keinen Gott außer Allah, Allah ist größer, und es gibt keine Macht und keine Kraft außer durch Allah.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.43 `wakeBody` — When waking up from sleep
+
+> الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي وَرَدَّ عَلَىَّ رُوحِي وَأَذِنَ لِي بِذِكْرِهِ
+
+- **Quelle:** Jami` at-Tirmidhi 3401 · Einstufung: Hasan · [vergleichen](https://sunnah.com/tirmidhi:3401)
+- **Anlass (en):** When waking up from sleep
+- **Anlass (de):** Beim Aufwachen aus dem Schlaf
+- **Anlass (ar):** عند الاستيقاظ من النوم
+- **Bedeutung (en):** All praise is for Allah, who gave me well-being in my body, returned my soul to me and permitted me to remember Him.
+- **Bedeutung (de):** Alles Lob gebührt Allah, der mir Wohlergehen in meinem Körper geschenkt, mir meine Seele zurückgegeben und mir erlaubt hat, Seiner zu gedenken.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.44 `dressed` — When putting on a garment
+
+> الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ
+
+- **Quelle:** Sunan Abi Dawud 4023 · Einstufung: Hasan · [vergleichen](https://sunnah.com/abudawud:4023)
+- **Anlass (en):** When putting on a garment
+- **Anlass (de):** Beim Anziehen eines Kleidungsstücks
+- **Anlass (ar):** عند لبس الثوب
+- **Bedeutung (en):** All praise is for Allah, who clothed me with this garment and provided it for me, without any might or power on my part.
+- **Bedeutung (de):** Alles Lob gebührt Allah, der mich mit diesem Gewand bekleidet und es mir beschert hat, ohne dass ich Macht oder Kraft dazu gehabt hätte.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.45 `newClothes` — Said to someone who put on a new garment
+
+> تُبْلِي وَيُخْلِفُ اللَّهُ تَعَالَى
+
+- **Quelle:** Sunan Abi Dawud 4020 · Einstufung: Sahih · [vergleichen](https://sunnah.com/abudawud:4020)
+- **Anlass (en):** Said to someone who put on a new garment
+- **Anlass (de):** Zu jemandem gesagt, der ein neues Gewand angezogen hat
+- **Anlass (ar):** كان يُقال لمن لبس ثوبًا جديدًا
+- **Bedeutung (en):** May you wear it out, and may Allah replace it for you.
+- **Bedeutung (de):** Mögest du es abtragen, und Allah ersetze es dir.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.46 `newClothes2` — Said by the Prophet ﷺ to Umar, who wore a white garment that was washed
+
+> الْبَسْ جَدِيدًا وَعِشْ حَمِيدًا وَمُتْ شَهِيدًا
+
+- **Quelle:** Sunan Ibn Majah 3558 · Einstufung: Sahih · [vergleichen](https://sunnah.com/ibnmajah:3558)
+- **Anlass (en):** Said by the Prophet ﷺ to Umar, who wore a white garment that was washed
+- **Anlass (de):** Vom Propheten ﷺ zu Umar gesagt, der ein gewaschenes weißes Hemd trug
+- **Anlass (ar):** قاله النبي ﷺ لعمر حين رأى عليه قميصًا أبيض غسيلًا
+- **Bedeutung (en):** Wear new clothes, live praised and die a martyr.
+- **Bedeutung (de):** Trage Neues, lebe lobenswert und sterbe als Märtyrer.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.47 `wcIn` — When entering the toilet
+
+> اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ
+
+- **Quelle:** Sahih al-Bukhari 142 · Einstufung: Sahih · [vergleichen](https://sunnah.com/bukhari:142)
+- **Anlass (en):** When entering the toilet
+- **Anlass (de):** Beim Betreten der Toilette
+- **Anlass (ar):** عند دخول الخلاء
+- **Bedeutung (en):** O Allah, I seek refuge with You from the evil male and female jinn.
+- **Bedeutung (de):** O Allah, ich suche Zuflucht bei Dir vor den männlichen und weiblichen bösen Geistern.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.48 `wcOut` — On leaving the toilet
+
+> غُفْرَانَكَ
+
+- **Quelle:** Sunan Abi Dawud 30 · Einstufung: Sahih · [vergleichen](https://sunnah.com/abudawud:30)
+- **Anlass (en):** On leaving the toilet
+- **Anlass (de):** Beim Verlassen der Toilette
+- **Anlass (ar):** عند الخروج من الغائط
+- **Bedeutung (en):** Your forgiveness.
+- **Bedeutung (de):** Um Deine Vergebung bitte ich.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.49 `wuduShahada` — After performing the ablution
+
+> أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
+
+- **Quelle:** Sahih Muslim 234 · Einstufung: Sahih · [vergleichen](https://sunnah.com/muslim:234)
+- **Anlass (en):** After performing the ablution
+- **Anlass (de):** Nach dem Vollzug der Gebetswaschung
+- **Anlass (ar):** بعد الفراغ من الوضوء
+- **Bedeutung (en):** I bear witness that there is no god but Allah, alone, without partner, and I bear witness that Muhammad is His servant and His messenger.
+- **Bedeutung (de):** Ich bezeuge, dass es keinen Gott gibt außer Allah, allein, ohne Teilhaber, und ich bezeuge, dass Muhammad Sein Diener und Sein Gesandter ist.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.50 `wuduTawwabin` — After the ablution, following the testimony of faith
+
+> اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ
+
+- **Quelle:** Jami` at-Tirmidhi 55 · Einstufung: Sahih · [vergleichen](https://sunnah.com/tirmidhi:55)
+- **Anlass (en):** After the ablution, following the testimony of faith
+- **Anlass (de):** Nach der Gebetswaschung, im Anschluss an das Glaubensbekenntnis
+- **Anlass (ar):** بعد الوضوء، عقب الشهادتين
+- **Bedeutung (en):** O Allah, make me one of those who often turn back to You in repentance, and make me one of those who purify themselves.
+- **Bedeutung (de):** O Allah, mache mich zu denen, die oft reumütig zu Dir umkehren, und mache mich zu denen, die sich reinigen.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.51 `newClothesLaka` — On putting on a new garment — he ﷺ named it, then said this
+
+> اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ
+
+- **Quelle:** Sunan Abi Dawud 4020 · Einstufung: Sahih · [vergleichen](https://sunnah.com/abudawud:4020)
+- **Anlass (en):** On putting on a new garment — he ﷺ named it, then said this
+- **Anlass (de):** Beim Anziehen eines neuen Kleidungsstücks — er ﷺ nannte es beim Namen und sagte dann dies
+- **Anlass (ar):** إذا استجد ثوبًا سماه باسمه ثم يقول
+- **Bedeutung (en):** O Allah, to You belongs all praise; You have clothed me with it. I ask You for its good and the good for which it was made, and I seek refuge in You from its evil and the evil for which it was made.
+- **Bedeutung (de):** O Allah, Dir gebührt alles Lob; Du hast mich damit bekleidet. Ich bitte Dich um das Gute daran und das Gute, wofür es gemacht wurde, und suche Zuflucht bei Dir vor dem Übel daran und dem Übel, wofür es gemacht wurde.
+- **Gezeigt in:** Du'as durch den Tag: wake
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.52 `hawqala` — When the muezzin says “Come to prayer” (ḥayya ʿalā ṣ-ṣalāh)
+
+> لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ
+
+- **Quelle:** Sahih al-Bukhari 613 · Einstufung: Sahih · [vergleichen](https://sunnah.com/bukhari:613)
+- **Anlass (en):** When the muezzin says “Come to prayer” (ḥayya ʿalā ṣ-ṣalāh)
+- **Anlass (de):** Wenn der Muezzin „Auf zum Gebet“ ruft
+- **Anlass (ar):** عند قول المؤذن: حَيَّ عَلَى الصَّلاَةِ
+- **Bedeutung (en):** There is no power and no strength except with Allah
+- **Bedeutung (de):** Es gibt keine Macht und keine Kraft außer bei Allah
+- **Gezeigt in:** Du'as durch den Tag: out
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.53 `athanTashahhud` — When hearing the muezzin
+
+> وَأَنَا أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ رَضِيتُ بِاللَّهِ رَبًّا وَبِمُحَمَّدٍ رَسُولاً
+
+- **Quelle:** Jami` at-Tirmidhi 210 · Einstufung: Sahih · [vergleichen](https://sunnah.com/tirmidhi:210)
+- **Anlass (en):** When hearing the muezzin
+- **Anlass (de):** Beim Hören des Muezzins
+- **Anlass (ar):** عند سماع المؤذن
+- **Bedeutung (en):** And I bear witness that there is no god but Allah alone, with no partner, and that Muhammad is His servant and Messenger. I am content with Allah as Lord and with Muhammad as Messenger
+- **Bedeutung (de):** Und ich bezeuge, dass es keinen Gott gibt außer Allah, den Einen, ohne Teilhaber, und dass Muhammad Sein Diener und Gesandter ist. Ich bin zufrieden mit Allah als Herrn und mit Muhammad als Gesandtem
+- **Gezeigt in:** Du'as durch den Tag: out
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.54 `mosqueIn` — When entering the mosque
+
+> اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ
+
+- **Quelle:** Sahih Muslim 713 · Einstufung: Sahih · [vergleichen](https://sunnah.com/muslim:713)
+- **Anlass (en):** When entering the mosque
+- **Anlass (de):** Beim Betreten der Moschee
+- **Anlass (ar):** عند دخول المسجد
+- **Bedeutung (en):** O Allah, open for me the doors of Your mercy
+- **Bedeutung (de):** O Allah, öffne mir die Tore Deiner Barmherzigkeit
+- **Gezeigt in:** Du'as durch den Tag: out
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.55 `mosqueOut` — When leaving the mosque
+
+> اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ
+
+- **Quelle:** Sahih Muslim 713 · Einstufung: Sahih · [vergleichen](https://sunnah.com/muslim:713)
+- **Anlass (en):** When leaving the mosque
+- **Anlass (de):** Beim Verlassen der Moschee
+- **Anlass (ar):** عند الخروج من المسجد
+- **Bedeutung (en):** O Allah, I ask You for Your bounty
+- **Bedeutung (de):** O Allah, ich bitte Dich um Deine Huld
+- **Gezeigt in:** Du'as durch den Tag: out
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.56 `afterEating` — After eating a meal
+
+> الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ
+
+- **Quelle:** Jami` at-Tirmidhi 3458 · Einstufung: Hasan · [vergleichen](https://sunnah.com/tirmidhi:3458)
+- **Anlass (en):** After eating a meal
+- **Anlass (de):** Nach dem Essen
+- **Anlass (ar):** بعد الأكل
+- **Bedeutung (en):** Praise be to Allah who fed me this and provided it for me, without any power or strength from me
+- **Bedeutung (de):** Alles Lob gebührt Allah, der mich dies speisen ließ und es mir beschert hat, ohne Macht und Kraft von mir
+- **Gezeigt in:** Du'as durch den Tag: evening
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.57 `blessMeal` — When one has eaten a meal
+
+> اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْرًا مِنْهُ
+
+- **Quelle:** Sunan Abi Dawud 3730 · Einstufung: Hasan · [vergleichen](https://sunnah.com/abudawud:3730)
+- **Anlass (en):** When one has eaten a meal
+- **Anlass (de):** Wenn man eine Mahlzeit gegessen hat
+- **Anlass (ar):** إذا أكل أحدكم طعامًا
+- **Bedeutung (en):** O Allah, bless it for us and feed us better than it
+- **Bedeutung (de):** O Allah, segne es für uns und gib uns Besseres als dies zu essen
+- **Gezeigt in:** Du'as durch den Tag: evening
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.58 `fedHoused` — When he ﷺ went to bed
+
+> الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَكَفَانَا وَآوَانَا وَكَمْ مِمَّنْ لاَ كَافِيَ لَهُ وَلاَ مُؤْوِيَ
+
+- **Quelle:** Jami` at-Tirmidhi 3396 · Einstufung: Sahih · [vergleichen](https://sunnah.com/tirmidhi:3396)
+- **Anlass (en):** When he ﷺ went to bed
+- **Anlass (de):** Wenn er ﷺ sich zu seinem Bett begab
+- **Anlass (ar):** إذا أوى إلى فراشه ﷺ
+- **Bedeutung (en):** Praise be to Allah who fed us, gave us drink, sufficed us and sheltered us — and how many there are who have no one to suffice them and no one to shelter them
+- **Bedeutung (de):** Alles Lob gebührt Allah, der uns speiste, uns tränkte, uns genügte und uns Obdach gab – wie viele gibt es, die keinen haben, der ihnen genügt, und keinen, der ihnen Obdach gibt
+- **Gezeigt in:** Du'as durch den Tag: sleep
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.59 `astaghfir` — The Prophet ﷺ said it more than seventy times a day
+
+> أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ
+
+- **Quelle:** Sahih al-Bukhari 6307 · Einstufung: Sahih · [vergleichen](https://sunnah.com/bukhari:6307)
+- **Anlass (en):** The Prophet ﷺ said it more than seventy times a day
+- **Anlass (de):** Der Prophet ﷺ sprach es mehr als siebzigmal am Tag
+- **Anlass (ar):** كان النبي ﷺ يقوله في اليوم أكثر من سبعين مرة
+- **Bedeutung (en):** I ask Allah for forgiveness and turn back to Him in repentance
+- **Bedeutung (de):** Ich bitte Allah um Vergebung und wende mich reuig zu Ihm
+- **Gezeigt in:** Du'as durch den Tag: morning
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.60 `nightJibril` — When he began the night prayer after rising from sleep
+
+> اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ
+
+- **Quelle:** Sahih Muslim 770 · Einstufung: Sahih · [vergleichen](https://sunnah.com/muslim:770)
+- **Anlass (en):** When he began the night prayer after rising from sleep
+- **Anlass (de):** Zu Beginn des Nachtgebets, wenn er aus dem Schlaf aufstand
+- **Anlass (ar):** عند افتتاح صلاته إذا قام من الليل
+- **Bedeutung (en):** O Allah, Lord of Jibril, Mikail and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen: You judge between Your servants in what they used to differ about. Guide me, by Your permission, to the truth in what has been differed over. Indeed, You guide whom You will to a straight path.
+- **Bedeutung (de):** O Allah, Herr von Dschibril, Mikail und Israfil, Schöpfer der Himmel und der Erde, Kenner des Verborgenen und des Sichtbaren: Du richtest zwischen Deinen Dienern über das, worin sie uneins waren. Leite mich mit Deiner Erlaubnis zur Wahrheit in dem, worüber man uneins ist. Wahrlich, Du leitest, wen Du willst, auf einen geraden Weg.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.61 `nightWajjahtu` — When he stood up to pray, at the opening of the prayer
+
+> وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَوَاتِ وَالأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ إِنَّ صَلاَتِي وَنُسُكِي وَمَحْيَاىَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ لاَ شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ
+
+- **Quelle:** Sahih Muslim 771 · Einstufung: Sahih · [vergleichen](https://sunnah.com/muslim:771)
+- **Anlass (en):** When he stood up to pray, at the opening of the prayer
+- **Anlass (de):** Wenn er sich zum Gebet stellte, zu Beginn des Gebets
+- **Anlass (ar):** إذا قام إلى الصلاة، عند افتتاحها
+- **Bedeutung (en):** I have turned my face to Him who originated the heavens and the earth, as one inclined to the truth, and I am not of the polytheists. Indeed, my prayer, my sacrifice, my living and my dying are for Allah, Lord of the worlds. He has no partner. This I was commanded, and I am of the Muslims.
+- **Bedeutung (de):** Ich habe mein Gesicht dem zugewandt, der die Himmel und die Erde erschaffen hat, als Rechtgeleiteter, und ich gehöre nicht zu den Götzendienern. Mein Gebet, mein Opfer, mein Leben und mein Sterben gehören Allah, dem Herrn der Welten. Er hat keinen Partner. Dies wurde mir befohlen, und ich gehöre zu den Muslimen.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.62 `tahajjud` — When he rose in the night to pray the night prayer (tahajjud)
+
+> اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ وَلَكَ الْحَمْدُ، لَكَ مُلْكُ السَّمَوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَوَاتِ وَالأَرْضِ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ صلى الله عليه وسلم حَقٌّ، وَالسَّاعَةُ حَقٌّ، اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لاَ إِلَهَ إِلاَّ أَنْتَ
+
+- **Quelle:** Sahih al-Bukhari 1120 · Einstufung: Sahih · [vergleichen](https://sunnah.com/bukhari:1120)
+- **Anlass (en):** When he rose in the night to pray the night prayer (tahajjud)
+- **Anlass (de):** Wenn er nachts zum Nachtgebet (Tahadschud) aufstand
+- **Anlass (ar):** إذا قام من الليل يتهجد
+- **Bedeutung (en):** O Allah, to You belongs all praise: You are the Upholder of the heavens and the earth and whoever is in them. To You belongs all praise: Yours is the dominion of the heavens and the earth and whoever is in them. To You belongs all praise: You are the Light of the heavens and the earth. To You belongs all praise: You are the Truth, Your promise is true, meeting You is true, Your word is true, Paradise is true, the Fire is true, the prophets are true, Muhammad ﷺ is true, and the Hour is true. O Allah, to You I have submitted, in You I have believed, on You I have relied, to You I have turned, for You I have disputed, and to You I have referred judgement. So forgive me what I have sent ahead and what I have left behind, what I have concealed and what I have declared. You are the One who brings forward and the One who puts back. There is no god but You.
+- **Bedeutung (de):** O Allah, Dir gebührt alles Lob: Du bist der Erhalter der Himmel und der Erde und dessen, was in ihnen ist. Dir gebührt alles Lob: Dein ist die Herrschaft über die Himmel und die Erde und was in ihnen ist. Dir gebührt alles Lob: Du bist das Licht der Himmel und der Erde. Dir gebührt alles Lob: Du bist die Wahrheit, Dein Versprechen ist wahr, die Begegnung mit Dir ist wahr, Dein Wort ist wahr, das Paradies ist wahr, das Feuer ist wahr, die Propheten sind wahr, Muhammad ﷺ ist wahr, und die Stunde ist wahr. O Allah, Dir habe ich mich ergeben, an Dich habe ich geglaubt, auf Dich habe ich vertraut, zu Dir habe ich mich gewandt, für Dich habe ich gestritten, und Dir habe ich das Urteil übergeben. So vergib mir, was ich vorausgeschickt und was ich zurückgelassen habe, was ich im Verborgenen und was ich offen getan habe. Du bist es, der voranstellt, und Du bist es, der zurückstellt. Es gibt keinen Gott außer Dir.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.63 `sajdaLaka` — In the prostration of the night prayer
+
+> اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+
+- **Quelle:** Sahih Muslim 771 · Einstufung: Sahih · [vergleichen](https://sunnah.com/muslim:771)
+- **Anlass (en):** In the prostration of the night prayer
+- **Anlass (de):** In der Niederwerfung des Nachtgebets
+- **Anlass (ar):** في سجوده من صلاة الليل
+- **Bedeutung (en):** O Allah, to You I have prostrated, in You I have believed, and to You I have submitted. My face has prostrated to Him who created it, shaped it, and opened its hearing and sight. Blessed be Allah, the best of creators.
+- **Bedeutung (de):** O Allah, vor Dir habe ich mich niedergeworfen, an Dich habe ich geglaubt, und Dir habe ich mich ergeben. Mein Gesicht hat sich vor dem niedergeworfen, der es erschaffen, geformt und ihm Gehör und Sehkraft geöffnet hat. Gesegnet sei Allah, der beste der Schöpfer.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.64 `sajdaForgive` — In his prostrations
+
+> اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ دِقَّهُ وَجِلَّهُ وَأَوَّلَهُ وَآخِرَهُ وَعَلاَنِيَتَهُ وَسِرَّهُ
+
+- **Quelle:** Sahih Muslim 483 · Einstufung: Sahih · [vergleichen](https://sunnah.com/muslim:483)
+- **Anlass (en):** In his prostrations
+- **Anlass (de):** In seinen Niederwerfungen
+- **Anlass (ar):** في سجوده
+- **Bedeutung (en):** O Allah, forgive me all my sins: the small and the great, the first and the last, the open and the secret.
+- **Bedeutung (de):** O Allah, vergib mir alle meine Sünden: die kleinen und die großen, die ersten und die letzten, die offenen und die verborgenen.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.65 `witrRida` — At the end of the witr prayer
+
+> اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَأَعُوذُ بِكَ مِنْكَ لاَ أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ
+
+- **Quelle:** Sunan Abi Dawud 1427 · Einstufung: Sahih · [vergleichen](https://sunnah.com/abudawud:1427)
+- **Anlass (en):** At the end of the witr prayer
+- **Anlass (de):** Am Ende des Witr-Gebets
+- **Anlass (ar):** في آخر وتره
+- **Bedeutung (en):** O Allah, I seek refuge in Your pleasure from Your displeasure, and in Your pardon from Your punishment, and I seek refuge in You from You. I cannot count Your praise; You are as You have praised Yourself.
+- **Bedeutung (de):** O Allah, ich suche Zuflucht bei Deinem Wohlgefallen vor Deinem Missfallen und bei Deiner Verzeihung vor Deiner Strafe, und ich suche Zuflucht bei Dir vor Dir. Ich kann Dein Lob nicht aufzählen; Du bist so, wie Du Dich selbst gelobt hast.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.66 `qunut` — In the qunut of the witr prayer, words the Prophet ﷺ taught al-Hasan
+
+> اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ وَعَافِنِي فِيمَنْ عَافَيْتَ وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ وَبَارِكْ لِي فِيمَا أَعْطَيْتَ وَقِنِي شَرَّ مَا قَضَيْتَ إِنَّكَ تَقْضِي وَلاَ يُقْضَى عَلَيْكَ وَإِنَّهُ لاَ يَذِلُّ مَنْ وَالَيْتَ وَلاَ يَعِزُّ مَنْ عَادَيْتَ تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ
+
+- **Quelle:** Sunan Abi Dawud 1425 · Einstufung: Sahih · [vergleichen](https://sunnah.com/abudawud:1425)
+- **Anlass (en):** In the qunut of the witr prayer, words the Prophet ﷺ taught al-Hasan
+- **Anlass (de):** Im Qunut des Witr-Gebets, Worte, die der Prophet ﷺ al-Hasan lehrte
+- **Anlass (ar):** في قنوت الوتر، كلمات علمها النبي صلى الله عليه وسلم للحسن
+- **Bedeutung (en):** O Allah, guide me among those You have guided, grant me well-being among those You have granted well-being, take me into Your care among those You have taken into Your care, bless me in what You have given, and protect me from the evil of what You have decreed. Indeed, You decree and none decrees over You. Indeed, he whom You support is not humiliated, and he whom You oppose is not honoured. Blessed are You, our Lord, and Exalted.
+- **Bedeutung (de):** O Allah, leite mich unter denen, die Du geleitet hast, gewähre mir Wohlergehen unter denen, denen Du Wohlergehen gewährt hast, nimm mich in Deine Obhut unter denen, die Du in Deine Obhut genommen hast, segne mir, was Du gegeben hast, und bewahre mich vor dem Übel dessen, was Du bestimmt hast. Wahrlich, Du bestimmst, und über Dich wird nicht bestimmt. Wahrlich, nicht erniedrigt wird, wem Du beistehst, und nicht geehrt wird, wen Du bekämpfst. Gesegnet bist Du, unser Herr, und erhaben.
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.67 `afterWitr` — After the closing salutation of the Witr prayer
+
+> سُبْحَانَ الْمَلِكِ الْقُدُّوسِ
+
+- **Quelle:** Sunan Abi Dawud 1430 · Einstufung: Sahih · [vergleichen](https://sunnah.com/abudawud:1430)
+- **Anzahl laut Hadith:** 3×
+- **Anlass (en):** After the closing salutation of the Witr prayer
+- **Anlass (de):** Nach dem Friedensgruß am Ende des Witr-Gebets
+- **Anlass (ar):** بعد السلام في الوتر
+- **Bedeutung (en):** Glory be to the King, the Most Holy
+- **Bedeutung (de):** Gepriesen sei der König, der Allheilige
+- **Gezeigt in:** Du'as durch den Tag: night
+- **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
+
+### 2.68 `yunus` — The call of Dhun-Nun (Yunus) when he called out in the belly of the fish
+
+> لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ
+
+- **Quelle:** Jami` at-Tirmidhi 3505 · Einstufung: Sahih · [vergleichen](https://sunnah.com/tirmidhi:3505)
+- **Anlass (en):** The call of Dhun-Nun (Yunus) when he called out in the belly of the fish
+- **Anlass (de):** Der Ruf des Dhun-Nun (Yunus), als er im Bauch des Fisches rief
+- **Anlass (ar):** دعوة ذي النون إذ دعا وهو في بطن الحوت
+- **Bedeutung (en):** There is no god but You; glory be to You. Indeed, I have been among the wrongdoers.
+- **Bedeutung (de):** Es gibt keinen Gott außer Dir; gepriesen seist Du. Wahrlich, ich gehörte zu den Ungerechten.
 - **Gezeigt in:** Du'as durch den Tag: night
 - **Entscheidung:** ☐ in Ordnung · ☐ ändern: ______
 
@@ -637,12 +976,12 @@ Fragen: Stimmt die Reihenfolge so (die Hadithe geben keine feste Reihenfolge vor
 
 | Zeit | Inhalt |
 |---|---|
-| wake | `wake` |
-| morning | `afterFajr`, `juwayriya`, `morning`, `bismillah` |
-| out | `home`, `homeRefuge`, `afterSalah` |
-| evening | `amsayna`, `eveningBi`, `words` |
-| sleep | `sleep`, `qini`, `fatir` |
-| night | `taarra`, Koran 2:285–286 |
+| wake | `wake`, `wakeBody`, `wcIn`, `wcOut`, `wuduShahada`, `wuduTawwabin`, `dressed`, `newClothesLaka`, `newClothes`, `newClothes2` |
+| morning | `afterFajr`, `juwayriya`, `morning`, `bismillah`, `subhan100`, `tahlil100`, `aslih`, `nafsi`, `ilm`, `ikfini`, `worry`, `hasana`, `astaghfir` |
+| out | `home`, `homeRefuge`, `mosqueIn`, `hawqala`, `athanTashahhud`, `afterSalah`, `mosqueOut`, `dhikr`, `heart`, `huda`, `zalamtu`, `sarrif`, `sadad` |
+| evening | `amsayna`, `eveningBi`, `words`, `afiya`, `zawal`, `afiyaDA`, `karb`, `hayy`, `iftar`, `afterEating`, `blessMeal` |
+| sleep | `sleep`, `bismikaRabb`, `aslamtu`, `qini`, `fatir`, `sayyid`, `fedHoused`, Koran 112:1–4, Koran 113:1–5, Koran 114:1–6 |
+| night | `taarra`, Koran 2:285–286, `nightJibril`, `nightWajjahtu`, `tahajjud`, `sajdaLaka`, `sajdaForgive`, `witrRida`, `qunut`, `afterWitr`, `yunus` |
 
 Die Grenzen der Zeiten rechnet die App aus den Gebetszeiten (Aufwachen ±30 min um Fajr, Morgen bis Duha, "unterwegs" bis Asr, Abend bis Isha, Schlaf bis zur Mitte der Nacht). Frage: Ist die Zuordnung der einzelnen Du'as zu diesen Zeiten fachlich richtig?
 
